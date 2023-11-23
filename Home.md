@@ -1,1 +1,1 @@
-Welcome to the look-and-feel-custom-properties wiki!
+Opdracht: Pas custom properties toe in CSS, breng structuur aan in jouw CSS file en gebruik conventies
