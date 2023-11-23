@@ -11,7 +11,10 @@ je ziet hier dus dat er geen custom properties worden gebruikt.
 
 ## huidige css voor buttons met custom properties 
 Ik heb dus root gemaakt waarin alle kleuren in horen te staan en dus ook de kleuren van de knoppen. Hierdoor kan je de kleurwaarden op één plek aanpassen.  
-![image](https://github.com/RukiyaTossou/look-and-feel-custom-properties/assets/114156045/591c2715-7d4c-4a3b-80c1-6e918cc9adc6)![image](https://github.com/RukiyaTossou/look-and-feel-custom-properties/assets/114156045/2566c39b-6f83-458f-9bd7-c7b63fa12bcd)
+![image](https://github.com/RukiyaTossou/look-and-feel-custom-properties/assets/114156045/591c2715-7d4c-4a3b-80c1-6e918cc9adc6)
+
+***
+![image](https://github.com/RukiyaTossou/look-and-feel-custom-properties/assets/114156045/2566c39b-6f83-458f-9bd7-c7b63fa12bcd)
 
 
 Ook heb ik comments toegevoegd om aan te geven waar de code van de layout en style moet staan. Voor nu is dat voor mij duidelijk en overzichtelijk, ik denk dat het voor anderen ook duidelijk zal zijn,
@@ -22,4 +25,5 @@ Ook heb ik comments toegevoegd om aan te geven waar de code van de layout en sty
  
 
 
- 
+ https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax
+***
