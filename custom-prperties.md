@@ -22,8 +22,4 @@ Ik heb dus een `:root` gemaakt waarin alle kleuren in horen te staan en dus ook 
 
 Ook heb ik comments toegevoegd om aan te geven waar de code van de layout en style moet staan. Voor nu is dat voor mij duidelijk en overzichtelijk, ik denk dat het voor anderen ook duidelijk zal zijn,
 
-
-
-
- https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax
 ***
