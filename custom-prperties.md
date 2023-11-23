@@ -1,7 +1,7 @@
 # Analyseren
 Bekijk welke elementen in de livingstyleguide geschreven kunnen worden als custom properties in CSS. Denk bijvoorbeeld aan kleuren, spacing en font-sizes. Wanneer je jezelf aan het herhalen bent, bekijk dan of je custom properties kan inzetten.
 
-Ik ben met de code van de living styleguide gaan kijken welke elementen in css als custom propertie kunnen worden geschreven. Zelf heb ik gewerkt aan de buttons dus ben ik daarmee begonnen.
+Ik ben met de code van de living styleguide gaan kijken welke elementen in css als custom propertie kunnen worden geschreven. Zelf heb ik gewerkt aan de buttons dus ben ik daarmee begonnen. Ik zag geklijk dat er veel herhalende code was van kleuren waardes. Om dat te verbeteren moet er een root worden gemaakt waarin ik mijn curstom properties kan in zetten 
 # ontwerp/bouwen\
 ## oude css code buttons
 Iedere button was gestyled met zijn eigen kleurwaarde. Dit zorgde ervoor dat bepaalde kleuren code werd herhaald. Doordat
