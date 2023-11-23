@@ -10,7 +10,9 @@ Om dat te verbeteren moet er een root worden gemaakt waarin ik mijn custom prope
 je ziet hier dus dat er geen custom properties worden gebruikt.
 
 ## huidige css voor buttons met custom properties 
-Ik heb dus een `:root` gemaakt waarin alle kleuren in horen te staan en dus ook de kleuren van de knoppen. Hierdoor kan je de kleurwaarden op één plek aanpassen. Ik heb geprobeerd om te letten op de naamgeving en zo dus namen zoals `--button-red` of `--button-dark` vermeden.
+Ik heb dus een `:root` gemaakt waarin alle kleuren in horen te staan en dus ook de kleuren van de knoppen. Hierdoor kan je de kleurwaarden op één plek aanpassen. Ik heb geprobeerd om te letten op de naamgeving, namen zoals `--button-red` of `--button-dark` heb ik niet gebruikt. In plaats daarvan heb ik namen gebruikt die aangeven wat de variabele doet. bijvoorbeeld: ``
+
+
 ![image](https://github.com/RukiyaTossou/look-and-feel-custom-properties/assets/114156045/591c2715-7d4c-4a3b-80c1-6e918cc9adc6)
 
 ***
