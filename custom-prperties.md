@@ -13,6 +13,12 @@ je ziet hier dus dat er geen custom properties worden gebruikt.
 Ik heb dus root gemaakt waarin alle kleuren in horen te staan en dus ook de kleuren van de knoppen.
 ![image](https://github.com/RukiyaTossou/look-and-feel-custom-properties/assets/114156045/591c2715-7d4c-4a3b-80c1-6e918cc9adc6)
 
+Ook heb ik comments toegevoegd om aan te geven waar de code van de layout en style moet staan. Voor nu is dat voor mij duidelijk en overzichtelijk, ik denk dat het voor anderen ook duidelijk zal zijn,
+
+
+
+
+ 
 
 
  
