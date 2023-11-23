@@ -3,7 +3,7 @@ Ik ben gaan kijken naar de code van mijn living styleguide. Er zijn een aantal e
 
 # ontwerp/bouwen\
 ## oude css coor buttons
-Iedere button was gestyled met zijn eigen kleurwaarde. Dit zorgde ervoor dat bepaalde kleuren code herhalend was
+Iedere button was gestyled met zijn eigen kleurwaarde. Dit zorgde ervoor dat bepaalde kleuren code werd herhaald.
 
 ![image](https://github.com/RukiyaTossou/look-and-feel-custom-properties/assets/114156045/2f2e5064-a7bd-42e2-8df7-191640e93443)
 
