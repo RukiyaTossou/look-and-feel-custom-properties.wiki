@@ -1,6 +1,6 @@
 # Analyseren
-Ik ben met de code van de living styleguide gaan kijken welke elementen in css als custom propertie kunnen worden geschreven. Zelf heb ik gewerkt aan de buttons dus ben ik daarmee begonnen. Ik zag geklijk dat er veel herhalende code was van kleuren waardes. 
-Om dat te verbeteren moet er een root worden gemaakt waarin ik mijn curstom properties kan in zetten zodat ik allen maar variables voor de kleuren kan gebruiken.
+Ik ben met de code van de living styleguide gaan kijken welke elementen in css als custom propertie kunnen worden geschreven. Zelf heb ik gewerkt aan de buttons dus ben ik daarmee begonnen. Ik zag gelijk dat er veel herhalende code was van kleuren waardes. 
+Om dat te verbeteren moet er een root worden gemaakt waarin ik mijn custom properties kan in zetten zodat ik allen maar variables voor de kleuren kan gebruiken.
 
 # ontwerp/bouwen\
 ## oude css code buttons
