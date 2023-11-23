@@ -27,6 +27,8 @@ Ook heb ik comments toegevoegd om aan te geven waar de code van de layout en sty
 Je kan ook padding in de `:root` zetten, dat heb ik voor tekst en headers gedaan. Nu kan ik in één keer de padding aanpassen voor bijvoorbeeld alle normale tekst.  
 ![image](https://github.com/RukiyaTossou/look-and-feel-custom-properties/assets/114156045/2566c39b-6f83-458f-9bd7-c7b63fa12bcd)
 
+**font**
+Voor de font zijn er ook custom properties. 
 
 
 
