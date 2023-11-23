@@ -1,9 +1,10 @@
 # Analyseren
-Ik ben gaan kijken naar de code van mijn living styleguide. Er zijn een aantal elementen die kunnen worden geschreven als custom properties. Ik ben gaan kijken naar de kleuren van de buttons. 
+Bekijk welke elementen in de livingstyleguide geschreven kunnen worden als custom properties in CSS. Denk bijvoorbeeld aan kleuren, spacing en font-sizes. Wanneer je jezelf aan het herhalen bent, bekijk dan of je custom properties kan inzetten.
 
+Ik ben met de code van de living styleguide gaan kijken welke elementen in css als custom propertie kunnen worden geschreven. Zelf heb ik gewerkt aan de buttons dus ben ik daarmee begonnen.
 # ontwerp/bouwen\
-## oude css coor buttons
-Iedere button was gestyled met zijn eigen kleurwaarde. Dit zorgde ervoor dat bepaalde kleuren code werd herhaald.
+## oude css code buttons
+Iedere button was gestyled met zijn eigen kleurwaarde. Dit zorgde ervoor dat bepaalde kleuren code werd herhaald. Doordat
 
 ![image](https://github.com/RukiyaTossou/look-and-feel-custom-properties/assets/114156045/2f2e5064-a7bd-42e2-8df7-191640e93443)
 
