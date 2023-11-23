@@ -28,7 +28,7 @@ Je kan ook padding in de `:root` zetten, dat heb ik voor tekst en headers gedaan
 ![image](https://github.com/RukiyaTossou/look-and-feel-custom-properties/assets/114156045/2566c39b-6f83-458f-9bd7-c7b63fa12bcd)
 
 **font**
-Voor de font zijn er ook custom properties. 
+Voor de font zijn er ook custom properties. Bij fonts is het belangrijk dat je fallback fonts hebt. Die zorgen ervoor dat de tekst leesbaar blijft, zelfs als de normale font niet kan worden geladen.
 
 
 
